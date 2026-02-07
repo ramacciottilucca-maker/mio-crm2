@@ -1,0 +1,8 @@
+{
+  "name": "ProprietàCRM - Property Management System",
+  "description": "A high-end CRM for short-term rental property management with Kanban pipeline, automated reports, and Google Workspace integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
